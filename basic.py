@@ -212,3 +212,4 @@ class son2(dad):
 s=son2()
 s.land()
 s.car()
+s.son1()
